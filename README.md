@@ -4,14 +4,14 @@ Aplicación de escritorio en Java con interfaz gráfica Swing para gestionar gas
 
 ## Características
 
-- ✅ **Gestión de Gastos**: Registrar, editar y eliminar gastos con fecha, monto, categoría y descripción
-- ✅ **Categorías Personalizadas**: Crear y gestionar categorías con colores personalizados
-- ✅ **Filtros Avanzados**: Filtrar gastos por fecha y/o categoría
-- ✅ **Reportes Gráficos**: Visualizar gastos con gráficos de barras por categoría
-- ✅ **Estadísticas**: Ver totales, promedios y distribución de gastos
-- ✅ **Persistencia de Datos**: Guardar y cargar datos automáticamente
-- ✅ **Interfaz en Español**: Todas las opciones y mensajes en español
-- ✅ **Sin Dependencias Externas**: Usa solo componentes nativos de Java Swing
+-  **Gestión de Gastos**: Registrar, editar y eliminar gastos con fecha, monto, categoría y descripción
+-  **Categorías Personalizadas**: Crear y gestionar categorías con colores personalizados
+-  **Filtros Avanzados**: Filtrar gastos por fecha y/o categoría
+-  **Reportes Gráficos**: Visualizar gastos con gráficos de barras por categoría
+-  **Estadísticas**: Ver totales, promedios y distribución de gastos
+-  **Persistencia de Datos**: Guardar y cargar datos automáticamente
+-  **Interfaz en Español**: Todas las opciones y mensajes en español
+-  **Sin Dependencias Externas**: Usa solo componentes nativos de Java Swing
 
 ## Requisitos
 
